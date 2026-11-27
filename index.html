@@ -170,8 +170,7 @@ const DAY=864e5;
 const $=id=>document.getElementById(id);
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 
-const SNAPSHOT={asof:"2026-11-25",fetched:"2026-11-26",csv:`Date,SPY,XLK,XLF,XLI,XLE,XLV,XLY,XLP,XLC,XLB,XLU,XLRE
-2025-10-22,667.80,142.75,52.43,152.87,43.90,145.96,118.65,79.74,115.64,44.16,45.20,42.54
+const SNAPSHOT={asof:"2026-11-25",fetched:"2026-11-27",csv:`Date,SPY,XLK,XLF,XLI,XLE,XLV,XLY,XLP,XLC,XLB,XLU,XLRE
 2025-10-23,671.76,144.54,52.54,154.78,44.48,146.04,119.19,79.35,115.25,44.69,45.16,42.50
 2025-10-24,677.25,146.79,53.11,154.91,44.03,146.03,118.83,79.09,115.55,44.51,45.70,42.65
 2025-10-27,685.24,149.50,53.33,155.79,44.14,146.37,120.54,79.22,117.16,44.48,45.82,42.74
